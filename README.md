@@ -78,5 +78,7 @@ Prototyping allows you to simulate how your app or website will behave.
 - Free UI Kits and Templates in Figma Community
 
 ---
+## 8. About
+Figma is a collaborative web application for interface design, with additional offline features enabled by desktop applications for macOS and Windows. The feature set of Figma focuses on user interface and user experience design, with an emphasis on real-time collaboration,[4] utilizing a variety of vector graphics editor and prototyping tools. The Figma mobile app for Android and iOS allows viewing and interacting with Figma prototypes in real-time on mobile and tablet devices.
 
 Now you’re ready to create your first design project using **frames, components, and prototypes**! 🎨
